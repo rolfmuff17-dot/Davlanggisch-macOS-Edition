@@ -6,6 +6,26 @@
         <description>Die neuesten Updates für den Davlanggisch Wörterbuch- &amp; Übersetzer-Client auf macOS.</description>
         <language>de</language>
         <item>
+            <title>Davlanggisch Version 1.9.1</title>
+            <description><![CDATA[
+                <h2>Neuheiten &amp; Fehlerbehebungen in Davlanggisch 1.9.1 (Build 25):</h2>
+                <ul>
+                    <li><strong>Echte Live-Cloud-Synchronisation repariert &amp; auf Davlinggo erweitert:</strong> Verlauf, Favoriten, Kaya KI-Chats und neu auch dein Davlinggo-Fortschritt (XP, Serie, Level &amp; abgeschlossene Einheiten) werden jetzt zuverlässig in Echtzeit über Supabase zwischen macOS, Windows, Android und Website synchronisiert.</li>
+                    <li><strong>Alter lokaler Anmelde-Workaround auf macOS entfernt:</strong> Die frühere lokale <code>session.json</code>-Speicherung, die aktuelle Supabase-Tokens blockierte, wurde vollständig entfernt.</li>
+                    <li><strong>Konto löschen &amp; Wörterbuch herunterladen im Kontomenü:</strong> Im Profil-Menü kannst du nun das komplette Wörterbuch mit Speicherort-Auswahl lokal speichern oder dein Konto inklusive aller synchronisierten Daten direkt in Supabase löschen.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Sat, 19 Dec 2026 10:18:35 +0100</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>1.9.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/rolfmuff17-dot/Davlanggisch-macOS-Edition/releases/download/v1.9.1/Davlanggisch-1.9.1.dmg"
+                length="3580251"
+                type="application/x-apple-diskimage"
+                sparkle:edSignature="6u0HQeyBh0JHPuko4wu5UMc2rqFP/JhTze1KDpzpQ3c8F+50/GQyu8vgrdDHeyqyRfa283geKrYbm3s2BsmFBg==" />
+        </item>
+        <item>
             <title>Davlanggisch Version 1.9.0</title>
             <description><![CDATA[
                 <h2>Neuheiten &amp; Verbesserungen in Davlanggisch 1.9.0 (Build 24):</h2>
